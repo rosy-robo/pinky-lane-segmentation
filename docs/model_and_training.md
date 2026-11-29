@@ -69,7 +69,7 @@ pinky-export --model weights/best_checkpoint.pt --output weights/model.torchscri
 
 이미지 CLI는 `mask.png`, `overlay.png`, `prediction.json`을 출력합니다. 영상 CLI는 오버레이 영상과 프레임별 JSONL, 요약 JSON을 출력하며 오디오는 포함하지 않습니다. `ffmpeg`가 있으면 H.264 MP4를 만들고, 없으면 OpenCV MJPG AVI를 사용합니다. 추론은 입력 영상을 320×240으로 바꾸고 `argmax` 후 맨 위 `ignore_top`개 행을 255로 표시합니다. 모든 출력 명령은 이미 존재하는 파일이나 디렉터리를 덮어쓰지 않습니다.
 
-저장소에는 학습 가중치가 기본 포함되지 않습니다. 기존 로컬 TorchScript 파일은 이름과 무관하게 `--format torchscript`로 불러올 수 있습니다. 팀에서 별도로 공유하는 `best_checkpoint.pt`도 별도 경로에서 지정합니다. 추론에는 SAM 의존성이 없습니다.
+저장소에는 학습 가중치가 기본 포함되지 않습니다. 기존 로컬 TorchScript 파일은 이름과 무관하게 `--format torchscript`로 불러올 수 있습니다. 별도로 보관하는 `best_checkpoint.pt`도 별도 경로에서 지정합니다. 추론에는 SAM 의존성이 없습니다.
 
 ## Python API
 
