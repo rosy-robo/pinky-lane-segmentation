@@ -1,13 +1,13 @@
 # Pinky Lane Segmentation
 
-`now2466/pinky-lane-segmentation`은 Pinky 주행 영상의 차선과 노면 표식을 분할하는 PyTorch 프로젝트입니다. 기존 4-class LaneUNet 가중치와 호환되는 4-class 모델, 과속방지턱을 추가한 5-class 모델, 데이터 검사·학습·평가·이미지/영상 추론·TorchScript 내보내기 명령을 제공합니다.
+`rosy-robo/pinky-lane-segmentation`은 Pinky 주행 영상의 차선과 노면 표식을 분할하는 PyTorch 프로젝트입니다. 기존 4-class LaneUNet 가중치와 호환되는 4-class 모델, 과속방지턱을 추가한 5-class 모델, 데이터 검사·학습·평가·이미지/영상 추론·TorchScript 내보내기 명령을 제공합니다.
 
 이 저장소에는 학습 데이터와 모델 가중치를 넣지 않습니다. 데이터와 가중치는 별도로 준비해 로컬 경로에 둡니다. 모델은 픽셀별 역할을 분할하며, 교차로에서 어떤 경로를 선택할지 단독으로 결정하지 않습니다.
 
 ## 가져오기
 
 ```bash
-git clone https://github.com/now2466/pinky-lane-segmentation.git
+git clone https://github.com/rosy-robo/pinky-lane-segmentation.git
 cd pinky-lane-segmentation
 ```
 
